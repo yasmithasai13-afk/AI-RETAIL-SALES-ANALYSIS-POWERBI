@@ -1,0 +1,21 @@
+Product ID,Product Name,Product Category,Unit Price,Profit Margin
+P001,Laptop,Electronics,55000,0.12
+P002,Smartphone,Electronics,22000,0.15
+P003,Headphones,Electronics,2500,0.22
+P004,Smart Watch,Electronics,6000,0.18
+P005,Bluetooth Speaker,Electronics,3500,0.2
+P006,T-Shirt,Fashion,700,0.3
+P007,Jeans,Fashion,1800,0.28
+P008,Sneakers,Fashion,3200,0.25
+P009,Backpack,Fashion,1400,0.27
+P010,Formal Shirt,Fashion,1200,0.29
+P011,Rice 5kg,Groceries,450,0.1
+P012,Cooking Oil 1L,Groceries,160,0.12
+P013,Coffee 500g,Groceries,320,0.18
+P014,Tea 500g,Groceries,240,0.16
+P015,Biscuit Pack,Groceries,50,0.2
+P016,Mixer Grinder,Home Appliances,2800,0.19
+P017,Electric Kettle,Home Appliances,1200,0.21
+P018,Ceiling Fan,Home Appliances,2100,0.17
+P019,Bedsheet,Home & Living,900,0.26
+P020,Water Bottle,Home & Living,350,0.24
